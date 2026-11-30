@@ -10,5 +10,5 @@ const LINE =
 
 const outPath = "/output/entry.txt";
 mkdirSync(dirname(outPath), { recursive: true });
-writeFileSync(outPath, LINE, "utf8");
-console.log(`Wrote ${LINE.length} characters to ${outPath}`);
+writeFileSync(outPath, LINE + "\n", "utf8");
+console.log(`Wrote ${LINE.length} characters (plus trailing newline) to ${outPath}`);
